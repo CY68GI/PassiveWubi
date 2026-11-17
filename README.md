@@ -70,6 +70,8 @@ Flutter 编译产物位于 `build/`，发布产物位于 `dist/`，两者都不�
 
 项目详细说明见 [ABOUT.md](ABOUT.md)，版本变化见 [CHANGELOG.md](CHANGELOG.md)。
 
+迁移到新电脑、完整需求清单、构建发布流程和已知限制见 [MIGRATION_GUIDE.md](MIGRATION_GUIDE.md)。后续 AI 编程代理应先阅读 [AI_PROJECT_CONTEXT.md](AI_PROJECT_CONTEXT.md)。
+
 ## 致谢
 
 - 感谢王永民先生发明五笔字型输入法，为中文输入和本项目的字根学习体系奠定基础。
